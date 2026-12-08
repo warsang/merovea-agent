@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.warsang/merovea-agent",
+  "title": "Merovea Cyber",
+  "description": "Read-only MCP server for Merovea Cyber assessments, findings, SARIF and reports.",
+  "repository": {
+    "url": "https://github.com/warsang/merovea-agent",
+    "source": "github",
+    "subfolder": "apps/agent-mcp"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://cyber.merovea.tech",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@merovea/agent-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MEROVEA_AGENT_CONFIG",
+          "description": "Path to the credentials file written by the Merovea agent CLI.",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "MEROVEA_API_URL",
+          "description": "API base URL. Defaults to https://cyber.merovea.tech/api.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

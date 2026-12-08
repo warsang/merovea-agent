@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "merovea-agent"
+version = "1.0.0"
+description = "Read-only Python client for Merovea Cyber assessments, findings, SARIF and reports"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "LicenseRef-Proprietary"
+authors = [{ name = "Merovea Cyber", email = "support@merovea.tech" }]
+keywords = [
+    "merovea",
+    "cyber",
+    "security",
+    "pentest",
+    "security-assessment",
+    "vulnerability-management",
+    "ai-agent",
+    "mcp",
+    "sarif",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Topic :: Security",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://cyber.merovea.tech"
+Documentation = "https://cyber.merovea.tech/docs/cli"
+AgentSetup = "https://cyber.merovea.tech/docs/connect-your-agent"
+Source = "https://github.com/warsang/merovea-agent/tree/main/python/merovea-agent"
+Issues = "https://github.com/warsang/merovea-agent/issues"
+
+[project.scripts]
+merovea-agent = "merovea_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+merovea_agent = ["py.typed"]
