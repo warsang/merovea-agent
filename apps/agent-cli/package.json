@@ -1,6 +1,6 @@
 {
   "name": "@merovea/agent-cli",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Read-only CLI for connecting an agent to a Merovea Cyber account",
   "type": "module",
   "bin": {

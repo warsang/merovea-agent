@@ -8,13 +8,13 @@
     "source": "github",
     "subfolder": "apps/agent-mcp"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://cyber.merovea.tech",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@merovea/agent-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": {
         "type": "stdio"
       },
